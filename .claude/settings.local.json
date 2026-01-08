@@ -5,7 +5,10 @@
       "Bash(python3:*)",
       "Bash(pip3 install:*)",
       "Bash(chmod:*)",
-      "Bash(./next_ski_event.py:*)"
+      "Bash(./next_ski_event.py:*)",
+      "Bash(./next_ski_event.sh:*)",
+      "Bash(curl:*)",
+      "Bash(pkill:*)"
     ]
   }
 }
